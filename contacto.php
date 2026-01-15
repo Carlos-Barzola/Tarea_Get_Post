@@ -6,7 +6,7 @@
 </head>
 <body>
 
-    <h1>Datos enviados desde el formulario</h1>
+    <h1>Datos enviados mediante formulario</h1>
 
     <?php
         if ($_SERVER["REQUEST_METHOD"] == "POST") {
@@ -18,7 +18,7 @@
     ?>
 
     <br>
-    <a href="index.php">Volver al inicio</a>
+    <a href="index.php">Inicio</a>
 
 </body>
 </html>
