@@ -36,7 +36,7 @@ Permite ver la diferencia entre ambos métodos y cómo PHP puede procesar estos 
 
 ---
 
-📌 Funcionalidades incluidas
+## 📌 Funcionalidades incluidas
 
 - Uso del método GET para enviar y recuperar parámetros desde la URL.
 
@@ -48,7 +48,7 @@ Permite ver la diferencia entre ambos métodos y cómo PHP puede procesar estos 
 
 ---
 
-🧠 Conceptos demostrados
+## 🧠 Conceptos demostrados
 
 - Este proyecto permite practicar y comprender:
 
@@ -62,7 +62,7 @@ Permite ver la diferencia entre ambos métodos y cómo PHP puede procesar estos 
 
 ---
 
-📚 Estado del proyecto
+## 📚 Estado del proyecto
 
 Proyecto académico / ejemplo de práctica.
 Puede servir como base para formularios más complejos o para integrarse con bases de datos.
